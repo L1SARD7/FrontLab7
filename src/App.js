@@ -4,7 +4,6 @@ import Content from './components/Content';
 import Image from './components/Image';
 import GoodsCard from './components/GoodsCard';
 
-// Дані для галереї товарів
 const goods = [
     { id: 1, name: "Apple", price: 25, image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Red_Apple.jpg/1200px-Red_Apple.jpg" },
     { id: 2, name: "Pear", price: 30, image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Pears.jpg" },

@@ -9,7 +9,6 @@ class Content extends Component {
         };
     }
 
-    // Методи для зміни кольорів (як у Лаб 4)
     toggleStyle1 = () => {
         this.setState({ isStyle1: !this.state.isStyle1 });
     };

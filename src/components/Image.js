@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 
 function Image() {
-    const [width, setWidth] = useState(600); // Початкова ширина
-    const [isVisible, setIsVisible] = useState(true); // Видимість
+    const [width, setWidth] = useState(600); 
+    const [isVisible, setIsVisible] = useState(true);
 
     const addImage = () => setIsVisible(true);
     const increaseImage = () => setWidth(width + 50);
